@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <title>SAICYNAMON.PL — Sklep serwera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span>SAI<span class="gold">CYNAMON</span><small>SKLEP SERWERA MINECRAFT</small></span></a>
+    <nav><a href="#sklep">Sklep</a><a href="#konto">Konto</a><button class="nav-admin" id="adminOpen">Panel admina</button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">OFICJALNY SKLEP SERWERA</p>
+        <h1>Twoja gra.<br><span>Twoje zasady.</span></h1>
+        <p class="sub">Zdobywaj SaiCoins, odblokowuj rangi i korzystaj z dodatkowych możliwości na serwerze.</p>
+        <a class="primary-btn" href="#sklep">PRZEJDŹ DO SKLEPU <b>↗</b></a>
+      </div>
+      <div class="hero-card">
+        <div class="coin-orbit"><div class="coin">SC</div></div>
+        <p class="card-label">WALUTA SERWERA</p><h2>SaiCoins</h2>
+        <p class="muted">Jedna waluta. Wiele możliwości.</p>
+        <div class="card-line"><span>SKLEP</span><span>RANGI</span><span>NAGRODY</span></div>
+      </div>
+    </section>
+
+    <section class="account section" id="konto">
+      <div class="section-heading"><div><p class="eyebrow">STREFA GRACZA</p><h2>Twoje konto</h2></div><span class="status"><i></i> SYSTEM KONTA</span></div>
+      <div class="account-grid">
+        <div class="panel login-panel" id="loginPanel">
+          <h3>Zaloguj się</h3>
+          <p class="muted">Wpisz nick i potwierdź logowanie kodem otrzymanym w grze.</p>
+          <form id="startLoginForm">
+            <label for="playerNick">Nick Minecraft</label>
+            <input id="playerNick" name="nick" minlength="3" maxlength="16" autocomplete="off" placeholder="TwójNick" required>
+            <button class="primary-btn full" type="submit">WYŚLIJ KOD W GRZE</button>
+          </form>
+          <form id="verifyForm" class="verify-form hidden">
+            <label for="loginCode">Kod z gry</label>
+            <input id="loginCode" inputmode="numeric" maxlength="8" placeholder="Kod weryfikacyjny" required>
+            <button class="primary-btn full" type="submit">POTWIERDŹ LOGOWANIE</button>
+          </form>
+          <p class="hint">Sam nick nie wystarcza do zalogowania — chronimy konta przed podszywaniem się.</p>
+        </div>
+        <div class="panel balance-panel">
+          <div class="balance-top"><span class="eyebrow">TWOJE SALDO</span><span class="coin-mini">SC</span></div>
+          <div class="balance" id="balance">— <small>SC</small></div>
+          <p class="muted" id="accountStatus">Zaloguj się, aby zobaczyć saldo.</p>
+          <div class="balance-bottom"><span>SAICYNAMON.PL</span><span id="loggedNick">GOŚĆ</span></div>
+          <button class="text-btn hidden" id="logoutBtn">Wyloguj</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sklep">
+      <div class="section-heading"><div><p class="eyebrow">ODBLOCKUJ WIĘCEJ</p><h2>Sklep rang</h2></div><p class="muted section-note">Wybierz rangę i kup ją za SaiCoins.</p></div>
+      <div class="shop-grid">
+        <article class="rank-card">
+          <div class="rank-icon">✦</div><p class="rank-tier">RANGA I</p><h3>VIP</h3><p class="muted">Pierwszy krok do dodatkowych przywilejów.</p><div class="price">500 <small>SC</small></div><button class="buy-btn" data-rank="vip">KUP VIP</button>
+        </article>
+        <article class="rank-card featured">
+          <span class="popular">POPULARNA</span><div class="rank-icon">✧</div><p class="rank-tier">RANGA II</p><h3>SVIP</h3><p class="muted">Więcej możliwości dla aktywnych graczy.</p><div class="price">1 000 <small>SC</small></div><button class="buy-btn" data-rank="svip">KUP SVIP</button>
+        </article>
+        <article class="rank-card">
+          <div class="rank-icon">◆</div><p class="rank-tier">RANGA III</p><h3>MVP</h3><p class="muted">Wyższy poziom serwerowych dodatków.</p><div class="price">2 000 <small>SC</small></div><button class="buy-btn" data-rank="mvp">KUP MVP</button>
+        </article>
+        <article class="rank-card">
+          <div class="rank-icon">♛</div><p class="rank-tier">RANGA IV</p><h3>LEGEND</h3><p class="muted">Najwyższa ranga w sklepie.</p><div class="price">4 000 <small>SC</small></div><button class="buy-btn" data-rank="legend">KUP LEGEND</button>
+        </article>
+      </div>
+      <p class="hint shop-hint">Ceny i nazwy rang są przykładowe. Przed uruchomieniem ustaw odpowiadające im grupy w LuckPerms.</p>
+    </section>
+
+    <section class="section how">
+      <p class="eyebrow">PROSTO I BEZPIECZNIE</p><h2>Jak to działa?</h2>
+      <div class="steps"><div><b>01</b><h3>Zaloguj się</h3><p class="muted">Potwierdź swój nick kodem z gry.</p></div><div><b>02</b><h3>Sprawdź saldo</h3><p class="muted">Zobacz, ile SaiCoins masz na koncie.</p></div><div><b>03</b><h3>Wybierz rangę</h3><p class="muted">Kup rangę, a system zleci jej nadanie.</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SAI<span class="gold">CYNAMON</span><small>OFICJALNA STRONA SERWERA</small></span></a><span>© <span id="year"></span> SAICYNAMON.PL</span><span class="muted">Minecraft server shop</span></footer>
+
+  <div class="modal hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <div class="modal-card">
+      <button class="close" id="adminClose" aria-label="Zamknij">×</button>
+      <p class="eyebrow">DOSTĘP ZASTRZEŻONY</p><h2 id="adminTitle">Panel administratora</h2>
+      <form id="adminLoginForm">
+        <label for="adminUser">Login</label><input id="adminUser" autocomplete="username" required>
+        <label for="adminPass">Hasło</label><input id="adminPass" type="password" autocomplete="current-password" required>
+        <button class="primary-btn full" type="submit">ZALOGUJ DO PANELU</button>
+      </form>
+      <div id="adminTools" class="hidden">
+        <p class="muted">Doładuj saldo wybranego gracza.</p>
+        <form id="grantForm">
+          <label for="grantNick">Nick gracza</label><input id="grantNick" maxlength="16" required>
+          <label for="grantAmount">Liczba coinów</label><input id="grantAmount" type="number" min="1" max="1000000" required>
+          <label for="grantReason">Powód (opcjonalnie)</label><input id="grantReason" maxlength="100" placeholder="Nagroda za event">
+          <button class="primary-btn full" type="submit">DOŁADUJ KONTO</button>
+        </form>
+        <button class="text-btn" id="adminLogout">Wyloguj administratora</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast hidden" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
